@@ -3,6 +3,19 @@
     <channel>
         <title>LocalFlow</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Wed, 11 Nov 2026 14:13:30 -0500</pubDate>
+            <link>https://github.com/johansalazar-ladatam/localflow-releases</link>
+            <sparkle:version>0.1.2</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/johansalazar-ladatam/localflow-releases/releases/download/v0.1.2/LocalFlow-0.1.2-macOS-arm64.dmg" length="134836251" type="application/octet-stream" sparkle:edSignature="WhjDsomknE+H32u0Qw9bKuNOTUPtJYsn5mNqkjneCPUJpGtjr66InqUl3rLhN+GnX1M9SGjJVtsnXjGh1VU2CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/johansalazar-ladatam/localflow-releases/releases/download/v0.1.2/LocalFlow0.1.2-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="36866982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K4Euq+rHiU2hKF1GRaIF3XvyricGczN6YWj1Sn7m/Gh+568ju3frThP3ruj49uAyrnQ9w8bYOAhFoCV/TLfWCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Sun, 09 Aug 2026 21:00:15 -0500</pubDate>
             <link>https://github.com/johansalazar-ladatam/localflow-releases</link>
