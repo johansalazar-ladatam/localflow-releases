@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalFlow Support</title>
+<meta name="description" content="LocalFlow: private dictation for Mac. Support, privacy policy and license terms.">
+<link rel="canonical" href="https://johansalazar-ladatam.github.io/localflow-releases/support/">
+<link rel="alternate" hreflang="es" href="https://johansalazar-ladatam.github.io/localflow-releases/es/support/">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="../" aria-label="LocalFlow home"><img src="../assets/icon.png" alt="" width="36" height="36"><span>LocalFlow</span></a>
+<nav>
+<a href="../support/" aria-current="page">Support</a>
+<a href="../privacy/">Privacy</a>
+<a href="../terms/">License</a>
+<a class="lang" href="../es/support/" lang="es" hreflang="es">Español</a>
+</nav>
+</header>
+<main>
+<h1>LocalFlow Support</h1>
+<p>Something not working, or a question about LocalFlow? Write to <strong><a href="mailto:johan@ladatam.com">johan@ladatam.com</a></strong>, in English or Spanish. It helps to include:</p>
+<ul>
+<li>your LocalFlow version (menu bar icon, then <strong>About LocalFlow</strong>) and edition: Mac App Store or direct download;</li>
+<li>your Mac model and macOS version;</li>
+<li>what you did, what you expected, and what happened instead.</li>
+</ul>
+<h2 id="getting-started">Getting started</h2>
+<h3 id="which-macs-can-run-localflow">Which Macs can run LocalFlow?</h3>
+<p>A Mac with Apple silicon (M1 or later) and macOS 14 or later.</p>
+<h3 id="how-do-i-dictate">How do I dictate?</h3>
+<p>Press Command+Shift+Space, speak, and press it again. You can also click the floating mascot. In the "Hold to talk" mode LocalFlow listens only while you hold the shortcut. The shortcut and the mode are in <strong>Settings…</strong>, in LocalFlow's menu bar icon.</p>
+<h3 id="where-does-my-text-go">Where does my text go?</h3>
+<p>In the Mac App Store edition, LocalFlow puts the text on the clipboard and the menu bar shows "Copied · press ⌘V": press Command+V where you want it. The direct edition pastes the text at your cursor for you, and leaves it on the clipboard when it cannot paste.</p>
+<h3 id="the-first-launch-says-it-is-downloading-a-model-is-that-normal">The first launch says it is downloading a model. Is that normal?</h3>
+<p>Yes. LocalFlow downloads its speech model once, from about 75 MB to 3 GB depending on the size you choose, and the dashboard shows the progress. After that, dictation works offline. If the download fails because there is no connection, LocalFlow retries by itself.</p>
+<h3 id="how-do-i-change-the-language-or-the-model">How do I change the language or the model?</h3>
+<p>In <strong>Settings…</strong>: pick the dictation language (or automatic detection) and the Whisper model. Smaller models are faster; larger ones are more accurate.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="localflow-doesn-t-hear-me">LocalFlow doesn't hear me</h3>
+<p>Open System Settings, then Privacy &amp; Security, then Microphone, and check that LocalFlow is allowed. In LocalFlow's Settings, check which microphone is selected. With AirPods or another headset, make sure it is connected.</p>
+<h3 id="the-shortcut-does-nothing">The shortcut does nothing</h3>
+<p>Another app may be using the same shortcut: choose a different one in Settings. In the Mac App Store edition the shortcut must include Command or Control. In the direct edition, also allow LocalFlow under Privacy &amp; Security, Input Monitoring.</p>
+<h3 id="the-direct-edition-copies-the-text-but-does-not-paste-it">The direct edition copies the text but does not paste it</h3>
+<p>Allow LocalFlow under System Settings, Privacy &amp; Security, Accessibility. Until then the text stays on the clipboard for you to paste with Command+V.</p>
+<h3 id="the-transcription-has-mistakes">The transcription has mistakes</h3>
+<p>Try a larger model, pick your language instead of automatic detection, and add names and unusual terms to your personal vocabulary in Settings.</p>
+<h2 id="your-data">Your data</h2>
+<h3 id="is-my-voice-sent-anywhere">Is my voice sent anywhere?</h3>
+<p>No. Speech recognition runs on your Mac. The <a href="../privacy/">Privacy Policy</a> has the details.</p>
+<h3 id="how-do-i-delete-my-history">How do I delete my history?</h3>
+<p>In the dashboard's Statistics view, <strong>Clear text</strong> removes the saved text of your dictations and keeps the statistics; <strong>Clear all</strong> removes the whole history. <strong>Export CSV</strong> and <strong>Export JSON</strong> save a copy first.</p>
+<h3 id="how-do-i-remove-everything-localflow-stored">How do I remove everything LocalFlow stored?</h3>
+<p>Quit LocalFlow and delete the app. Then delete its data:</p>
+<ul>
+<li>Mac App Store edition: the folder <code>~/Library/Containers/com.johansalazar.localflow</code>.</li>
+<li>Direct edition: the folder <code>~/.localflow</code>, and the speech models, which are the folders whose names start with <code>models--mlx-community--whisper</code> in <code>~/.cache/huggingface/hub</code>. Deactivate your license first (see below) so that its entry is removed from your Keychain.</li>
+</ul>
+<h3 id="where-is-the-diagnostic-log">Where is the diagnostic log?</h3>
+<p>Mac App Store edition: <code>~/Library/Containers/com.johansalazar.localflow/Data/Library/Logs/LocalFlow/app.log</code>. Direct edition: <code>~/.localflow/app.log</code>. It records technical events, not what you dictate, and it helps us when you report a problem.</p>
+<h2 id="purchases-and-licenses">Purchases and licenses</h2>
+<h3 id="mac-app-store-edition">Mac App Store edition</h3>
+<p>Apple handles the purchase, the updates and the refunds. To ask for a refund, go to <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a>.</p>
+<h3 id="direct-edition-activating">Direct edition: activating</h3>
+<p>Open LocalFlow and enter the license key and the email address from your purchase receipt. Activation needs an internet connection; afterwards LocalFlow works offline for up to seven days at a time.</p>
+<h3 id="direct-edition-moving-to-another-mac">Direct edition: moving to another Mac</h3>
+<p>A license key works on up to two Macs at the same time. To free one, open the dashboard on the Mac you no longer use and choose <strong>Deactivate on this Mac</strong>. If you no longer have that Mac, write to us.</p>
+<h3 id="direct-edition-updates">Direct edition: updates</h3>
+<p>LocalFlow checks for updates about once a day. You can also choose <strong>Check for Updates…</strong> in its menu.</p>
+<h3 id="direct-edition-refunds-and-lost-license-keys">Direct edition: refunds and lost license keys</h3>
+<p>Write to us with the email address you used for the purchase.</p>
+<h2 id="legal">Legal</h2>
+<ul>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../terms/">License agreement, direct edition</a></li>
+<li><a href="../terms/app-store/">License terms, Mac App Store edition</a></li>
+</ul>
+</main>
+<footer>
+<p>© 2026 Johan Sebastián Salazar (Ladatam)</p>
+</footer>
+</body>
+</html>

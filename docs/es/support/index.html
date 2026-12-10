@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soporte de LocalFlow</title>
+<meta name="description" content="LocalFlow: dictado privado para Mac. Soporte, política de privacidad y términos de licencia.">
+<link rel="canonical" href="https://johansalazar-ladatam.github.io/localflow-releases/es/support/">
+<link rel="alternate" hreflang="en" href="https://johansalazar-ladatam.github.io/localflow-releases/support/">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="../../es/" aria-label="Inicio de LocalFlow"><img src="../../assets/icon.png" alt="" width="36" height="36"><span>LocalFlow</span></a>
+<nav>
+<a href="../../es/support/" aria-current="page">Soporte</a>
+<a href="../../es/privacy/">Privacidad</a>
+<a href="../../es/terms/">Licencia</a>
+<a class="lang" href="../../support/" lang="en" hreflang="en">English</a>
+</nav>
+</header>
+<main>
+<h1>Soporte de LocalFlow</h1>
+<p>¿Algo no funciona o tienes una pregunta sobre LocalFlow? Escribe a <strong><a href="mailto:johan@ladatam.com">johan@ladatam.com</a></strong>, en español o en inglés. Ayuda que incluyas:</p>
+<ul>
+<li>tu versión de LocalFlow (icono de la barra de menús y luego <strong>Acerca de LocalFlow</strong>) y tu edición: Mac App Store o descarga directa;</li>
+<li>el modelo de tu Mac y tu versión de macOS;</li>
+<li>qué hiciste, qué esperabas y qué pasó.</li>
+</ul>
+<h2 id="primeros-pasos">Primeros pasos</h2>
+<h3 id="en-qué-mac-funciona-localflow">¿En qué Mac funciona LocalFlow?</h3>
+<p>En un Mac con Apple silicon (M1 o posterior) y macOS 14 o posterior.</p>
+<h3 id="cómo-dicto">¿Cómo dicto?</h3>
+<p>Pulsa Comando+Mayúsculas+Espacio, habla y vuelve a pulsarlo. También puedes hacer clic en la mascota flotante. En el modo «Mantener pulsado para hablar», LocalFlow escucha solo mientras mantienes el atajo. El atajo y el modo están en <strong>Configuración…</strong>, en el icono de LocalFlow de la barra de menús.</p>
+<h3 id="adónde-va-mi-texto">¿Adónde va mi texto?</h3>
+<p>En la edición de la Mac App Store, LocalFlow deja el texto en el portapapeles y la barra de menús muestra «Copiado · pulsa ⌘V»: pulsa Comando+V donde lo quieras. La edición directa pega el texto donde está tu cursor, y lo deja en el portapapeles cuando no puede pegarlo.</p>
+<h3 id="al-abrirla-por-primera-vez-dice-que-está-descargando-un-modelo-es-normal">Al abrirla por primera vez dice que está descargando un modelo. ¿Es normal?</h3>
+<p>Sí. LocalFlow descarga su modelo de voz una sola vez, de unos 75 MB a 3 GB según el tamaño que elijas, y el panel muestra el progreso. Después, el dictado funciona sin conexión. Si la descarga falla porque no hay conexión, LocalFlow lo reintenta solo.</p>
+<h3 id="cómo-cambio-el-idioma-o-el-modelo">¿Cómo cambio el idioma o el modelo?</h3>
+<p>En <strong>Configuración…</strong>: elige el idioma de dictado (o la detección automática) y el modelo de Whisper. Los modelos pequeños son más rápidos; los grandes, más precisos.</p>
+<h2 id="solución-de-problemas">Solución de problemas</h2>
+<h3 id="localflow-no-me-oye">LocalFlow no me oye</h3>
+<p>Abre Configuración del Sistema, luego Privacidad y seguridad, luego Micrófono, y comprueba que LocalFlow esté permitido. En la Configuración de LocalFlow, revisa qué micrófono está seleccionado. Con AirPods u otros auriculares, asegúrate de que estén conectados.</p>
+<h3 id="el-atajo-no-hace-nada">El atajo no hace nada</h3>
+<p>Puede que otra app use el mismo atajo: elige otro en Configuración. En la edición de la Mac App Store el atajo debe incluir Comando o Control. En la edición directa, permite además LocalFlow en Privacidad y seguridad, Monitoreo de entrada.</p>
+<h3 id="la-edición-directa-copia-el-texto-pero-no-lo-pega">La edición directa copia el texto pero no lo pega</h3>
+<p>Permite LocalFlow en Configuración del Sistema, Privacidad y seguridad, Accesibilidad. Mientras tanto, el texto queda en el portapapeles para que lo pegues con Comando+V.</p>
+<h3 id="la-transcripción-tiene-errores">La transcripción tiene errores</h3>
+<p>Prueba un modelo más grande, elige tu idioma en lugar de la detección automática y añade nombres y términos poco comunes a tu vocabulario personal en Configuración.</p>
+<h2 id="tus-datos">Tus datos</h2>
+<h3 id="mi-voz-se-envía-a-algún-sitio">¿Mi voz se envía a algún sitio?</h3>
+<p>No. El reconocimiento de voz funciona en tu Mac. La <a href="../../es/privacy/">Política de Privacidad</a> tiene los detalles.</p>
+<h3 id="cómo-borro-mi-historial">¿Cómo borro mi historial?</h3>
+<p>En la vista Estadísticas del panel, <strong>Borrar textos</strong> elimina el texto guardado de tus dictados y conserva las estadísticas; <strong>Borrar todo</strong> elimina todo el historial. <strong>Exportar CSV</strong> y <strong>Exportar JSON</strong> guardan antes una copia.</p>
+<h3 id="cómo-elimino-todo-lo-que-guardó-localflow">¿Cómo elimino todo lo que guardó LocalFlow?</h3>
+<p>Sal de LocalFlow y elimina la app. Después borra sus datos:</p>
+<ul>
+<li>Edición de la Mac App Store: la carpeta <code>~/Library/Containers/com.johansalazar.localflow</code>.</li>
+<li>Edición directa: la carpeta <code>~/.localflow</code> y los modelos de voz, que son las carpetas cuyo nombre empieza por <code>models--mlx-community--whisper</code> en <code>~/.cache/huggingface/hub</code>. Desactiva antes tu licencia (ver abajo) para que su entrada se elimine de tu Llavero.</li>
+</ul>
+<h3 id="dónde-está-el-registro-de-diagnóstico">¿Dónde está el registro de diagnóstico?</h3>
+<p>Edición de la Mac App Store: <code>~/Library/Containers/com.johansalazar.localflow/Data/Library/Logs/LocalFlow/app.log</code>. Edición directa: <code>~/.localflow/app.log</code>. Anota eventos técnicos, no lo que dictas, y nos ayuda cuando reportas un problema.</p>
+<h2 id="compras-y-licencias">Compras y licencias</h2>
+<h3 id="edición-de-la-mac-app-store">Edición de la Mac App Store</h3>
+<p>Apple gestiona la compra, las actualizaciones y los reembolsos. Para pedir un reembolso, entra en <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a>.</p>
+<h3 id="edición-directa-activación">Edición directa: activación</h3>
+<p>Abre LocalFlow e introduce la clave de licencia y el correo electrónico de tu recibo de compra. La activación necesita conexión a internet; después LocalFlow funciona sin conexión hasta siete días seguidos.</p>
+<h3 id="edición-directa-pasar-a-otro-mac">Edición directa: pasar a otro Mac</h3>
+<p>Una clave de licencia funciona en hasta dos Mac al mismo tiempo. Para liberar uno, abre el panel en el Mac que ya no usas y elige <strong>Desactivar en este Mac</strong>. Si ya no tienes ese Mac, escríbenos.</p>
+<h3 id="edición-directa-actualizaciones">Edición directa: actualizaciones</h3>
+<p>LocalFlow busca actualizaciones aproximadamente una vez al día. También puedes elegir <strong>Buscar actualizaciones…</strong> en su menú.</p>
+<h3 id="edición-directa-reembolsos-y-claves-de-licencia-perdidas">Edición directa: reembolsos y claves de licencia perdidas</h3>
+<p>Escríbenos con el correo electrónico que usaste en la compra.</p>
+<h2 id="legal">Legal</h2>
+<ul>
+<li><a href="../../es/privacy/">Política de Privacidad</a></li>
+<li><a href="../../es/terms/">Contrato de licencia, edición directa</a></li>
+<li><a href="../../es/terms/app-store/">Términos de licencia, edición de la Mac App Store</a></li>
+</ul>
+</main>
+<footer>
+<p>© 2026 Johan Sebastián Salazar (Ladatam)</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalFlow Privacy Policy</title>
+<meta name="description" content="LocalFlow: private dictation for Mac. Support, privacy policy and license terms.">
+<link rel="canonical" href="https://johansalazar-ladatam.github.io/localflow-releases/privacy/">
+<link rel="alternate" hreflang="es" href="https://johansalazar-ladatam.github.io/localflow-releases/es/privacy/">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="../" aria-label="LocalFlow home"><img src="../assets/icon.png" alt="" width="36" height="36"><span>LocalFlow</span></a>
+<nav>
+<a href="../support/">Support</a>
+<a href="../privacy/" aria-current="page">Privacy</a>
+<a href="../terms/">License</a>
+<a class="lang" href="../es/privacy/" lang="es" hreflang="es">Español</a>
+</nav>
+</header>
+<main>
+<h1>LocalFlow Privacy Policy</h1>
+<p><strong>Last updated: 2026-12-10</strong></p>
+<p>LocalFlow is a dictation app for Mac made by Johan Sebastián Salazar, an individual based in Medellín, Colombia, doing business as Ladatam ("we"). This policy covers both editions of LocalFlow — the Mac App Store edition and the direct edition sold through our reseller, Lemon Squeezy — and this website.</p>
+<h2 id="the-short-version">The short version</h2>
+<p>LocalFlow turns your voice into text on your Mac. The app sends us nothing: not your audio, not your text, not how you use it. It has no account, no advertising, no analytics and no tracking.</p>
+<p>The only personal information we ever receive comes from outside the app: the order details our reseller shares with us when you buy the direct edition, and whatever you write when you contact us.</p>
+<h2 id="what-stays-on-your-mac">What stays on your Mac</h2>
+<ul>
+<li><strong>Audio.</strong> LocalFlow records from your microphone only while you are dictating. The recording is held in memory, transcribed on your Mac and discarded; it is never saved to disk.</li>
+<li><strong>History.</strong> For each dictation LocalFlow keeps statistics on your Mac: date, duration, transcription time, word and character counts and the model used. The text itself is kept only if you turn on "Save dictation text" in Settings, which is off by default. Saved text is deleted automatically once it is older than the number of days you choose (30 by default). You can export the history, or clear it or only its text, at any time from LocalFlow's dashboard.</li>
+<li><strong>Settings and logs.</strong> Your settings, your personal dictionary and a diagnostic log are stored on your Mac. The log records technical events, such as how long a transcription took or which microphone was used, not what you dictated. In the Mac App Store edition these files live inside the app's own container; in the direct edition, in the <code>.localflow</code> folder of your home folder.</li>
+<li><strong>Clipboard.</strong> LocalFlow places dictated text on the clipboard so it can be pasted. In the Mac App Store edition you paste it yourself. The direct edition normally pastes it for you and then puts back what was on the clipboard before. Text that is still being transcribed is marked so that clipboard managers that honor the standard markers don't keep it, and LocalFlow asks macOS to keep what it puts on the clipboard on this Mac, so Universal Clipboard does not share it with your other devices.</li>
+<li><strong>Optional polishing with Ollama.</strong> If you turn on "Polish with local Ollama", which is off by default, LocalFlow sends the text of each dictation to the Ollama app running on your own Mac to fix punctuation and grammar. LocalFlow only talks to Ollama on your Mac, never to another computer. What Ollama does with the text depends on how you have set it up: a model that Ollama runs in the cloud, for example, processes the text on Ollama's servers.</li>
+</ul>
+<p>None of this is sent to us.</p>
+<h2 id="when-localflow-uses-the-internet">When LocalFlow uses the internet</h2>
+<ul>
+<li><strong>Speech models.</strong> LocalFlow downloads the speech model it needs from Hugging Face (huggingface.co): the default model the first time you open the app, and any other model the first time you select it. As with any download, Hugging Face receives your IP address, the names of the files requested and standard request information, such as the version of the download software. No audio, text or personal details are sent. Hugging Face's privacy policy is at <a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a>. Once a model is downloaded, dictation works offline.</li>
+<li><strong>Direct edition only — license.</strong> LocalFlow checks your license key with the licensing service of our reseller, Lemon Squeezy: when you activate or deactivate it, when the app starts, and about every 12 hours while it runs (more often while it retries after a period offline). These requests contain the license key, the activation's name or identifier and standard request information, such as your IP address and the app's version. They never contain your audio, text or dictionary. The email address you type to activate is compared on your Mac and is not sent. Your license key, its activation identifier and the purchase email are stored in your Mac's Keychain.</li>
+<li><strong>Direct edition only — updates.</strong> LocalFlow checks a public update feed hosted on GitHub about once a day, and when you choose "Check for Updates…". It downloads an update only when you agree to install it, unless you choose automatic updates. GitHub receives your IP address and standard request information.</li>
+</ul>
+<p>The Mac App Store edition makes no license or update requests: Apple sells and updates it.</p>
+<h2 id="permissions">Permissions</h2>
+<ul>
+<li><strong>Microphone</strong> — to record what you dictate.</li>
+<li><strong>Bluetooth</strong> — only to notice connected AirPods or headsets so LocalFlow can use their microphone.</li>
+<li><strong>Accessibility and Input Monitoring</strong> (direct edition only) — to detect the dictation shortcut and paste the text where your cursor is.</li>
+</ul>
+<h2 id="information-we-receive-outside-the-app">Information we receive outside the app</h2>
+<ul>
+<li><strong>When you buy the direct edition.</strong> Lemon Squeezy, LLC sells LocalFlow as our reseller and merchant of record. It collects your payment and billing details under its own privacy policy (<a href="https://www.lemonsqueezy.com/privacy">https://www.lemonsqueezy.com/privacy</a>) and shares with us the order information we need: your name, your email address, your billing location (such as country and region), what you bought and how much you paid, and your license key with its activations. We never receive your complete card details.</li>
+<li><strong>When you buy on the Mac App Store.</strong> Apple processes the purchase under its own privacy policy and does not tell us who you are. Apple gives us sales totals and, if you have chosen to share analytics with app developers, anonymous crash and usage statistics.</li>
+<li><strong>When you contact us.</strong> If you write to us, we receive your email address and whatever you include in your message.</li>
+<li><strong>This website.</strong> These pages are hosted on GitHub Pages. They use no cookies, analytics or advertising. GitHub, as the host, receives visitors' IP addresses; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a>.</li>
+</ul>
+<h2 id="how-we-use-this-information">How we use this information</h2>
+<ul>
+<li>Order information: to deliver your license and help you with it, to keep the accounting and tax records the law requires, and to prevent fraud.</li>
+<li>Messages you send us: to answer you and to fix the problems you report.</li>
+</ul>
+<p>We do not sell personal information, we do not use it for advertising, and we do not share it with anyone except the service providers named in this policy, or the authorities when the law requires it.</p>
+<p>We keep order information while your license is in use and for as long as accounting and tax law requires. We keep your messages only for as long as we need them to handle your request and any follow-up.</p>
+<p>If the data-protection law of the European Union or the United Kingdom applies to you, our legal bases are the performance of our contract with you and our legal obligations (order information), and our legitimate interest in answering you (messages).</p>
+<h2 id="where-information-is-processed">Where information is processed</h2>
+<p>We are based in Colombia. Lemon Squeezy, GitHub, Hugging Face and our email provider are based in the United States and may process information there and in other countries.</p>
+<h2 id="your-rights">Your rights</h2>
+<p>You can ask us what personal information we hold about you, ask us to correct, update or delete it, and withdraw any consent you have given, by writing to the address below. It is free. Under Colombian law (Law 1581 of 2012) we answer queries within 10 business days and claims within 15 business days.</p>
+<p>Depending on where you live, you may also have the right to object to or restrict our use of your information, to receive a copy of it, and to complain to your data-protection authority: in Colombia, the Superintendencia de Industria y Comercio (<a href="https://www.sic.gov.co">https://www.sic.gov.co</a>); in the European Union, the authority of your country.</p>
+<p>What LocalFlow keeps on your Mac is in your hands: the support page explains how to delete it.</p>
+<h2 id="children">Children</h2>
+<p>LocalFlow is a general-purpose tool. It is not directed at children, and the app collects no information from anyone.</p>
+<h2 id="changes">Changes</h2>
+<p>If this policy changes, we will update the date above and publish the new version at this address.</p>
+<h2 id="contact">Contact</h2>
+<p>Johan Sebastián Salazar (Ladatam), Medellín, Antioquia, Colombia. Questions about privacy: <strong><a href="mailto:johan@ladatam.com">johan@ladatam.com</a></strong>.</p>
+</main>
+<footer>
+<p>© 2026 Johan Sebastián Salazar (Ladatam)</p>
+</footer>
+</body>
+</html>
